@@ -12,6 +12,41 @@
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
+    "plugins": [
+      [
+      "expo-camera",
+      {
+        "cameraPermission": "App membutuhkan akses kamera"
+      }
+      ],
+    [
+      "expo-image-picker",
+      {
+        "photoPermission": "App membutuhkan akses galeri untuk memilih foto"
+      }
+      ],
+    [
+      "expo-location",
+      {
+        "locationPermission": "App membutuhkan akses lokasi untuk menampilkan lokasi Anda"
+      }
+      ],
+    [
+      "expo-notifications",
+      {
+        "notificationPermission": "App membutuhkan izin untuk mengirim notifikasi",
+        "icon": "./assets/notification-icon.png",
+        "color": "#ffffff"
+      } 
+    ],
+    [
+      "expo-media-library",
+      {
+        "photosPermission": "App membutuhkan akses ke galeri untuk menyimpan foto",
+        "savePhotosPermission": "App membutuhkan izin untuk menyimpan foto ke galeri"
+      }    
+    ],
+  ],
     "ios": {
       "supportsTablet": true
     },
